@@ -18,14 +18,60 @@ Stable by design. Callable from anywhere.
 Motto: **Write Once, Compile Everywhere**
 
 [![C](https://img.shields.io/badge/C-C11-A8B9CC?style=flat-square&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C11_(C_standard_revision))
+[![License: GPLv3+](https://img.shields.io/badge/license-GPLv3%2B%20with%20linking%20exception-blue?style=flat-square)](./LICENSE)
+[![Status](https://img.shields.io/badge/status-pre--alpha-orange?style=flat-square)](#status)
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Farklight.arklight-compiler.workers.dev%2F&style=flat-square&label=website)](https://arklight.arklight-compiler.workers.dev/)
 [![GitHub Stars](https://img.shields.io/github/stars/ARKlight-Ecosystem/C_ARKlight?style=flat-square&logo=github)](https://github.com/ARKlight-Ecosystem/C_ARKlight)
+[![Last Commit](https://img.shields.io/github/last-commit/ARKlight-Ecosystem/C_ARKlight?style=flat-square&logo=github)](https://github.com/ARKlight-Ecosystem/C_ARKlight/commits/main)
 [![Website Source](https://img.shields.io/badge/website-source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ARKlight-Ecosystem/ARKlight.dev)
 
 </div>
 </td>
 </tr>
 </table>
+
+## New here?
+
+If you're deciding whether C_ARKlight is the right layer for you,
+read in this order:
+
+1. **[Proposal & Architecture](./docs/PROPOSAL.md)** — why this
+   exists alongside the Python project, and how the two stay in sync.
+2. **[Terminology](./docs/TERMINOLOGY.md)** — IR vs. `.arklight`, the
+   one distinction every other doc assumes you already have.
+3. **[Addendum](./docs/ADDENDUM.md)** — the `.arklight` file format,
+   the compile-time model, and why the build is split the way it is.
+4. **[Implementation Log](./docs/IMPLEMENTATION.md)** — the staged
+   build-out, Stage -1 through Stage 8, if you want to see how this
+   was actually built rather than just how it's meant to work.
+
+Most people only need the [Overview](#overview) and [Get
+started](#get-started) sections below — start there, and come back to
+the docs above if you need the *why* behind a decision.
+
+> [!WARNING]
+> **Status: pre-alpha.** C_ARKlight is a work in progress — not even
+> worthy of being called "alpha" yet. Interfaces, the `.arklight`
+> format, and the staged backend layout can all still change. It
+> tracks a pinned, already-released version of ARKlight on purpose
+> (see [Where it fits](#where-it-fits)), so treat it as a slow-moving
+> mirror of a fast-moving project, not a drop-in replacement yet.
+
+---
+
+## Table of contents
+
+- [Overview](#overview)
+- [Where it fits](#where-it-fits)
+- [Status](#status)
+- [Get started](#get-started)
+- [The API](#the-api)
+- [What v1 includes](#what-v1-includes)
+- [Part of ARKlight](#part-of-arklight)
+- [Docs map](#docs-map)
+- [License](#license)
+
+---
 
 ## Overview
 
@@ -194,15 +240,62 @@ All long-form docs now live under [`docs/`](./docs):
 
 ---
 
+## Badge
+
+If you built your site with ARKlight, feel free to show it off:
+
+<p>
+<img src="https://raw.githubusercontent.com/ARKlight-Ecosystem/ARKlight/main/arklight-badge.svg" alt="Built with ARKlight" height="72">
+</p>
+
+Markdown:
+
+```md
+[![Built with ARKlight](https://raw.githubusercontent.com/ARKlight-Ecosystem/ARKlight/main/arklight-badge.svg)](https://github.com/ARKlight-Ecosystem/ARKlight)
+```
+
+HTML:
+
+```html
+<a href="https://github.com/ARKlight-Ecosystem/ARKlight">
+  <img src="https://raw.githubusercontent.com/ARKlight-Ecosystem/ARKlight/main/arklight-badge.svg" alt="Built with ARKlight" height="72">
+</a>
+```
+
+---
+
 ## License
 
 <a href="https://www.gnu.org/licenses/gpl-3.0"><img src="https://www.gnu.org/graphics/gplv3-127x51.png" alt="GNU GPLv3 Image"></a>
 
 C_ARKlight is licensed under the
 [GNU General Public License v3.0](https://github.com/ARKlight-Ecosystem/C_ARKlight/blob/main/LICENSE)
-or later plus the C_ARKLIGHT LINKING EXCEPTION — its own terms, distinct
-from ARKlight's (the Python project's scope carve-out doesn't fit a
-linkable C library, which is exactly why this exception exists). See
-[`LICENSE`](./LICENSE) in this repository. ARKlight's own license
-lives in its own repository:
+or later plus the **C_ARKlight Linking Exception** — its own terms,
+distinct from ARKlight's (the Python project's scope carve-out doesn't
+fit a linkable C library, which is exactly why this exception exists).
+Full text: [`LICENSE`](./LICENSE) in this repository.
+
+**Sites you build.** Compiling a site with C_ARKlight does not place
+that site's source or output under the GPL, and you're not obligated
+to carry a "Built with C_ARKlight" notice on it — with one exception:
+if the output includes a verbatim or lightly-modified copy of
+C_ARKlight's own GPL-licensed runtime fragment, that fragment stays
+under this license and must keep its existing attribution comment
+intact.
+
+**Linking against C_ARKlight.** The Linking Exception lets an
+Independent Module — any code that talks to C_ARKlight only through
+the public interface in `include/C_ARKlight.h` — be conveyed under
+terms of your own choosing, provided C_ARKlight's own source (and any
+modifications to it) stays available under this license, and the
+combined work keeps the attribution below.
+
+**Forks of C_ARKlight.** If you convey the library's source, or a
+work based on it, keep a visible "Based on C_ARKlight" or "Powered by
+C_ARKlight" notice alongside the usual GPL notices.
+
+**Logo and badge.** `ARKlight-logo.png` and `arklight-badge.svg` are not covered by the GPL grant above, and the ARKlight Additional Terms' scope section (`LICENSE`, "Additional Terms" §3) does not extend to them either -- that section only reaches the compiler's own source and the `arklight.js` runtime. You're welcome to display either image verbatim for the attribution use described in the [Badge](#badge) section above. Modifying them and distributing the result as "the ARKlight logo" or "the ARKlight badge," or using them in a way that implies endorsement by this project, is not covered by any license granted here.
+
+**ARKlight's own license** lives in its own repository and is
+unaffected by this one:
 [ARKlight-Ecosystem/ARKlight `LICENSE`](https://github.com/ARKlight-Ecosystem/ARKlight/blob/main/LICENSE).

@@ -196,7 +196,7 @@ All long-form docs now live under [`docs/`](./docs):
 
 ## License
 
-<a href="https://www.gnu.org/licenses/gpl-3.0">\<img src="https://www.gnu.org/graphics/gplv3-127x51.png" alt="GNU GPLv3 Image">\</a>
+<a href="https://www.gnu.org/licenses/gpl-3.0"><img src="https://www.gnu.org/graphics/gplv3-127x51.png" alt="GNU GPLv3 Image"></a>
 
 C_ARKlight is licensed under the
 [GNU General Public License v3.0](https://github.com/ARKlight-Ecosystem/C_ARKlight/blob/main/LICENSE)

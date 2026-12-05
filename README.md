@@ -33,29 +33,21 @@ Motto: **Write Once, Compile Everywhere**
 ## New here?
 
 If you're deciding whether C_ARKlight is the right layer for you,
-read in this order:
+read the docs in this order — full list with descriptions under
+[Docs map](#docs-map) below:
 
-1. **[Proposal & Architecture](./docs/PROPOSAL.md)** — why this
-   exists alongside the Python project, and how the two stay in sync.
-2. **[Terminology](./docs/TERMINOLOGY.md)** — IR vs. `.arklight`, the
-   one distinction every other doc assumes you already have.
-3. **[Addendum](./docs/ADDENDUM.md)** — the `.arklight` file format,
-   the compile-time model, and why the build is split the way it is.
-4. **[Implementation Log](./docs/IMPLEMENTATION.md)** — the staged
-   build-out, Stage -1 through Stage 8, if you want to see how this
-   was actually built rather than just how it's meant to work.
+1. `docs/PROPOSAL.md`
+2. `docs/TERMINOLOGY.md`
+3. `docs/ADDENDUM.md`
+4. `docs/IMPLEMENTATION.md`
 
 Most people only need the [Overview](#overview) and [Get
 started](#get-started) sections below — start there, and come back to
 the docs above if you need the *why* behind a decision.
 
 > [!WARNING]
-> **Status: pre-alpha.** C_ARKlight is a work in progress — not even
-> worthy of being called "alpha" yet. Interfaces, the `.arklight`
-> format, and the staged backend layout can all still change. It
-> tracks a pinned, already-released version of ARKlight on purpose
-> (see [Where it fits](#where-it-fits)), so treat it as a slow-moving
-> mirror of a fast-moving project, not a drop-in replacement yet.
+> **Status: pre-alpha.** See [Status](#status) below before depending
+> on this for anything beyond experimentation.
 
 ---
 
@@ -69,6 +61,7 @@ the docs above if you need the *why* behind a decision.
 - [What v1 includes](#what-v1-includes)
 - [Part of ARKlight](#part-of-arklight)
 - [Docs map](#docs-map)
+- [Badge](#badge)
 - [License](#license)
 
 ---
@@ -125,7 +118,13 @@ nothing experimental. What that includes is below.
 
 ## Status
 
-A work in progress. Not ready to sortie yet. Not even worthy to be referred as **Alpha** at the moment.
+A work in progress — not ready to sortie yet, not even worthy of
+being referred to as **Alpha** at the moment. Interfaces, the
+`.arklight` format, and the staged backend layout can all still
+change. It tracks a pinned, already-released version of ARKlight on
+purpose (see [Where it fits](#where-it-fits) above), so treat it as a
+slow-moving mirror of a fast-moving project, not a drop-in
+replacement yet.
 
 ---
 
@@ -242,7 +241,9 @@ All long-form docs now live under [`docs/`](./docs):
 
 ## Badge
 
-If you built your site with ARKlight, feel free to show it off:
+If you shipped something built on C_ARKlight, feel free to show it
+off — this reuses the shared ARKlight ecosystem badge, since
+C_ARKlight doesn't (yet) have its own:
 
 <p>
 <img src="https://raw.githubusercontent.com/ARKlight-Ecosystem/ARKlight/main/arklight-badge.svg" alt="Built with ARKlight" height="72">
@@ -294,7 +295,16 @@ combined work keeps the attribution below.
 work based on it, keep a visible "Based on C_ARKlight" or "Powered by
 C_ARKlight" notice alongside the usual GPL notices.
 
-**Logo and badge.** `ARKlight-logo.png` and `arklight-badge.svg` are not covered by the GPL grant above, and the ARKlight Additional Terms' scope section (`LICENSE`, "Additional Terms" §3) does not extend to them either -- that section only reaches the compiler's own source and the `arklight.js` runtime. You're welcome to display either image verbatim for the attribution use described in the [Badge](#badge) section above. Modifying them and distributing the result as "the ARKlight logo" or "the ARKlight badge," or using them in a way that implies endorsement by this project, is not covered by any license granted here.
+**Logo and badge.** `ARKlight-logo.png` and `arklight-badge.svg` are
+not covered by the GPL grant above, and the ARKlight Additional
+Terms' scope section (`LICENSE`, "Additional Terms" or even "Linking Exception"  §3) doesn't
+extend to them either — that section only reaches the compiler's own
+source and the `arklight.js` runtime. You're welcome to display
+either image verbatim for the attribution use described in the
+[Badge](#badge) section above. Modifying them and distributing the
+result as "the ARKlight logo" or "the ARKlight badge," or using them
+in a way that implies endorsement by either project, isn't covered by
+any license granted here.
 
 **ARKlight's own license** lives in its own repository and is
 unaffected by this one:

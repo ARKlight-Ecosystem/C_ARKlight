@@ -1,12 +1,12 @@
-\<table width="100%">
-\<tr>
-\<td width="180" valign="middle" align="center">
+<table width="100%">
+<tr>
+<td width="180" valign="middle" align="center">
 
-\<img src="https://raw.githubusercontent.com/ARKlight-Ecosystem/ARKlight/main/ARKlight-logo.png" alt="Rei">
+<img src="https://raw.githubusercontent.com/ARKlight-Ecosystem/ARKlight/main/ARKlight-logo.png" alt="Rei">
 
-\</td>
-\<td valign="middle">
-\<div align="center">
+</td>
+<td valign="middle">
+<div align="center">
 
 # C_ARKlight Compiler Framework
 
@@ -22,10 +22,10 @@ Motto: **Write Once, Compile Everywhere**
 [![GitHub Stars](https://img.shields.io/github/stars/ARKlight-Ecosystem/C_ARKlight?style=flat-square&logo=github)](https://github.com/ARKlight-Ecosystem/C_ARKlight)
 [![Website Source](https://img.shields.io/badge/website-source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ARKlight-Ecosystem/ARKlight.dev)
 
-\</div>
-\</td>
-\</tr>
-\</table>
+</div>
+</td>
+</tr>
+</table>
 
 ## Overview
 
@@ -196,7 +196,7 @@ All long-form docs now live under [`docs/`](./docs):
 
 ## License
 
-\<a href="https://www.gnu.org/licenses/gpl-3.0">\<img src="https://www.gnu.org/graphics/gplv3-127x51.png" alt="GNU GPLv3 Image">\</a>
+<a href="https://www.gnu.org/licenses/gpl-3.0">\<img src="https://www.gnu.org/graphics/gplv3-127x51.png" alt="GNU GPLv3 Image">\</a>
 
 C_ARKlight is licensed under the
 [GNU General Public License v3.0](https://github.com/ARKlight-Ecosystem/C_ARKlight/blob/main/LICENSE)
